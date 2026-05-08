@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Mini Store</title>
+    <link rel="stylesheet" href="register form.css">
+</head>
+<body>
+
+    <div class="auth-card">
+
+        <!-- Logo -->
+        <div class="logo-icon">
+            <img src="mini store2.png" alt="mini store logo">
+            <div class="brand">Mini Store</div>
+        </div>
+
+        <!-- Tab switcher -->
+        <div class="tab-active">
+            <div class="tab">
+                <a href="index.html" class="login">Login</a>
+            </div>
+            <p class="register">Register</p>
+        </div>
+
+        <!-- Title -->
+        <div class="auth-title">
+            <h3>Create an account</h3>
+        </div>
+        <div class="auth-sub">
+            <p>Join Mini Store and start shopping today</p>
+        </div>
+
+        <!-- Form -->
+        <fieldset>
+            <label for="username">Username</label>
+            <input required type="text" id="username" name="username" placeholder="Choose a username">
+        </fieldset>
+
+        <fieldset>
+            <label for="useremail">Email address</label>
+            <input required type="email" id="useremail" name="useremail" placeholder="you@example.com">
+        </fieldset>
+
+        <fieldset>
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 234 567 8900">
+        </fieldset>
+
+        <fieldset>
+            <label for="userpass">Password</label>
+            <input required type="password" id="userpass" name="userpass" placeholder="Create a password">
+        </fieldset>
+
+        <fieldset>
+            <label for="confirmpass">Confirm password</label>
+            <input required type="password" id="confirmpass" name="confirmpass" placeholder="Repeat your password">
+        </fieldset>
+
+        <!-- Password strength bar -->
+        <div class="strength-wrap">
+            <div class="strength-bar">
+                <div class="strength-fill" id="strength-fill"></div>
+            </div>
+            <span class="strength-label" id="strength-label">Password strength</span>
+        </div>
+
+        <button class="register-btn" id="register-btn">Create account</button>
+
+        <div class="switch-text">
+            <p>Already have an account?
+                <span class="login-link"><a href="login form.html">Login here</a></span>
+            </p>
+        </div>
+
+    </div>
+
+   
+
+</body>
+</html>
